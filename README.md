@@ -186,10 +186,6 @@ Bu proje MIT Lisansı altında dağıtılmaktadır. Detaylar için [LICENSE](LIC
 
 ## 📞 İletişim
 
-- **Proje Sahibi**: [Adınız Soyadınız]
-- **E-posta**: email@example.com
-- **GitHub**: [@kullaniciadi](https://github.com/kullaniciadi)
+- **Proje Sahibi**: UĞUR BERKTAŞ
+- **E-posta**: ugur_berktas@icloud.com
 
----
-
-**Matematiksel Keşiflerden Pratik Uygulamalara** 🚀
